@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Veille Technologique - Bases de Données</title>
+
+<style>
+
+
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    display:flex;
+    justify-content:center;
+    padding:40px 20px;
+    color:#333;
+}
+
+.container{
+    max-width:1100px;
+    width:100%;
+}
+
+
+h1{
+    text-align:center;
+    color:white;
+    margin-bottom:40px;
+    font-size:38px;
+    letter-spacing:1px;
+}
+
+
+.cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+    transition:0.4s ease;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+
+.card h2{
+    margin-top:0;
+    font-size:24px;
+    margin-bottom:15px;
+}
+
+
+.mysql{ color:#00758f; }
+.sqlite{ color:#003b57; }
+.mongodb{ color:#4db33d; }
+
+
+.card p{
+    line-height:1.6;
+    font-size:15px;
+}
+
+
+.conclusion{
+    margin-top:40px;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.2);
+}
+
+.conclusion h3{
+    margin-top:0;
+    text-align:center;
+}
+
+.conclusion p{
+    text-align:center;
+    font-size:16px;
+    line-height:1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Veille technologique : MySQL, SQLite et MongoDB</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2 class="mysql">MySQL</h2>
+<p>
+MySQL est une base de données relationnelle fonctionnant avec des tables et des relations strictes. 
+Elle garantit une forte cohérence des données grâce aux transactions ACID. 
+Elle est adaptée aux applications web structurées comme les plateformes de gestion ou les sites e-commerce, 
+où l’intégrité des données est primordiale.
+</p>
+</div>
+
+<div class="card">
+<h2 class="sqlite">SQLite</h2>
+<p>
+SQLite est également relationnelle, mais elle est intégrée directement dans l’application 
+sous forme de fichier local, sans serveur. 
+Elle est particulièrement utilisée dans les applications mobiles pour le stockage hors ligne. 
+Sa simplicité et sa légèreté en font une solution efficace pour les petits projets 
+ou les environnements embarqués.
+</p>
+</div>
+
+<div class="card">
+<h2 class="mongodb">MongoDB</h2>
+<p>
+MongoDB est une base de données NoSQL orientée documents. 
+Elle stocke les données en format JSON flexible, ce qui permet une grande adaptabilité. 
+Elle est souvent utilisée dans les applications web modernes, les réseaux sociaux 
+ou les systèmes évolutifs nécessitant une forte scalabilité.
+</p>
+</div>
+
+</div>
+
+<div class="conclusion">
+<h3>Conclusion</h3>
+<p>
+Le choix entre ces trois technologies dépend du type d’application, 
+du volume de données et du besoin en performance ou en flexibilité. 
+Un développeur doit comprendre ces différences afin de sélectionner 
+la solution la plus adaptée à son projet web ou mobile.
+</p>
+</div>
+
+</div>
+
+</body>
+</html>
